@@ -3,8 +3,8 @@ class Structkit < Formula
 
   desc "YAML-first project scaffolding tool with AI/MCP integration"
   homepage "https://structkit.app"
-  url "https://files.pythonhosted.org/packages/cb/fa/5520a26bdc26ad18225171578013d8e563bffb185b06d0baa7fb05656aa1/structkit-3.3.1.tar.gz"
-  sha256 "c00470b5198b61b5136b5a2ed7043ad855b527adebff8d8644fd052498f3fb5e"
+  url "https://files.pythonhosted.org/packages/9b/75/5a30398fbdfe7a09379c3ac27caa86b26bec35189b3b24b087092e99ddc2/structkit-3.3.2.tar.gz"
+  sha256 "4be590d7324fb75bcc73cf53e0a0bc2b3130f5331006db8e562caa51f4632f2a"
   license "Apache-2.0"
 
   depends_on "rust" => :build
